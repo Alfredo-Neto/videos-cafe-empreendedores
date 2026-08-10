@@ -1,4 +1,5 @@
 node_modules/
+.tools/
 .tools/ffmpeg/
 .tools/*.log
 .tools/*.err.log
@@ -6,4 +7,3 @@ node_modules/
 renders/*.mp4
 renders/*.webm
 .thumbnails/
-
